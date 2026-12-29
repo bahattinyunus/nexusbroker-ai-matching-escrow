@@ -15,9 +15,6 @@
 
 # 🔗 NexusBroker: The Intelligent Intermediary Protocol
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### "Markets, Automating Trust. The Broker of Truth."
 
 </div>
